@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700">
+  <rect width="900" height="700" fill="#d8dfdc"/>
+  <rect x="120" y="80" width="660" height="500" rx="12" fill="#8d9993"/>
+  <g opacity=".45" stroke="#f7f7f2" stroke-width="4">
+    <path d="M180 130h540M180 170h540M180 210h540M180 250h540M180 290h540M180 330h540M180 370h540M180 410h540M180 450h540M180 490h540"/>
+  </g>
+  <text x="60" y="650" font-family="Arial" font-size="38" fill="#222">SUNSCREEN</text>
+</svg>

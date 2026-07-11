@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700">
+  <rect width="900" height="700" fill="#b7c4bc"/>
+  <rect x="70" y="80" width="760" height="500" rx="12" fill="#56645c"/>
+  <rect x="155" y="135" width="590" height="390" fill="#c8d0cb"/>
+  <text x="60" y="650" font-family="Arial" font-size="38" fill="#222">OUTDOOR</text>
+</svg>
